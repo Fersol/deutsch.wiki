@@ -1,4 +1,4 @@
-Нужны:
+# Нужны:
 
 * Списки
 * Нумерованные списки
@@ -12,6 +12,8 @@
  
 Colors to use:
 #EC5F5F - $\color{#EC5F5F}{this~one}$
+
+## Kasus
 
 | | Nominativ| Akkusativ| Dativ| Genitiv|
 |---|---|---|---|---|

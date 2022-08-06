@@ -9,6 +9,7 @@
 * Картинки
 * Подсветка кода
 * Комментарии
+* TOC
  
 Colors to use:
 #EC5F5F - $\color{#EC5F5F}{this~one}$

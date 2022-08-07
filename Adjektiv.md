@@ -5,7 +5,7 @@
 
 Nach den Worten:
 ```
-dieser, jener, jeder, solcher, welcher
+diese, jene, jede, solche, welche
 ```
 
 |            | Nominativ | Akkusativ | Dativ | Genitiv |
@@ -15,7 +15,10 @@ dieser, jener, jeder, solcher, welcher
 | Femininum  |   $d{\color{#EC5F5F}ie} ~~~~~+~gut{\color{#E853D9}e} ~Frau$  <br /> $dies{\color{#EC5F5F}e}$        |     $d{\color{#EC5F5F}ie} ~~~~~+~gut{\color{#E853D9}e} ~Frau$  <br /> $dies{\color{#EC5F5F}e}$      |   $d{\color{#EC5F5F}er} ~~~~~+~gut{\color{#EC5F5F}en} ~Frau$  <br /> $dies{\color{#EC5F5F}er}$     |    $d{\color{#EC5F5F}er} ~~~~~+~gut{\color{#EC5F5F}en} ~Frau$  <br /> $dies{\color{#EC5F5F}er}$   |
 | Plural     |    $d{\color{#EC5F5F}ie} ~~~~~+~gut{\color{#EC5F5F}en} ~Blumen$   <br /> $dies{\color{#EC5F5F}e}$      |    $d{\color{#EC5F5F}ie} ~~~~~+~gut{\color{#EC5F5F}en} ~Blumen$   <br /> $dies{\color{#EC5F5F}e}$        |   $d{\color{#EC5F5F}en} ~~~~~+~gut{\color{#EC5F5F}en} ~Blumen$   <br /> $dies{\color{#EC5F5F}en}$     |    $d{\color{#EC5F5F}er} ~~~~~+~gut{\color{#EC5F5F}en} ~Blumen$   <br /> $dies{\color{#EC5F5F}er}$  |
 
-
+Plural nach den Worten:
+```
+kein, dein, mein, sein, unser
+```
 
 
 ## Adjektivdeklination nach unbestimmten Artikeln

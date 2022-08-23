@@ -18,3 +18,5 @@
 | Neutrum    |      das     |     das      |    dem   |    $\color{#EC5F5F}dessen$     |
 | Femininum  |       die    |     die      |    der   |     $\color{#EC5F5F}deren$    |
 | Plural     |      die     |      die     |     $\color{#EC5F5F}denen$  |     $\color{#EC5F5F}deren$     |
+
+Meine Kollegin, $\color{#EC5F5F}die$ Olga heißt, ist dreißig Jahre alt. – Моей коллеге, которую зовут Ольга, тридцать лет.

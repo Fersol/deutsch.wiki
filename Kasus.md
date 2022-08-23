@@ -1,24 +1,9 @@
-# Нужны:
 
-* Списки
-* Нумерованные списки
-    * Многоуровневые списки
-* Покраска текста
-* Таблицы
-    * Перенос текста в ячейках
-* Картинки
-* Подсветка кода
-* Комментарии
-* TOC
- 
-Colors to use:
-#EC5F5F - $\color{#EC5F5F}{this~one}$
+# Kasus
 
-## Kasus
-
-| | Nominativ| Akkusativ| Dativ| Genitiv|
+| | Nominativ <br /> Wer? Was?| Akkusativ <br /> Wen? Was? Wohin?| Dativ <br /> Wem? Wo?| Genitiv <br> Wessen?|
 |---|---|---|---|---|
-| Maskulinum| $d\color{#EC5F5F}{er}$| $d\color{#EC5F5F}{en}$| $d\color{#EC5F5F}{em}$| $d\color{#EC5F5F}{es}$|
-|Neutrum| $d\color{#EC5F5F}{as}$| $d\color{#EC5F5F}{as}$| $d\color{#EC5F5F}{em}$| $d\color{#EC5F5F}{es}$|
-|Femininum| $d\color{#EC5F5F}{ie}$| $d\color{#EC5F5F}{ie}$ | $d\color{#EC5F5F}{er}$| $d\color{#EC5F5F}{er}$|
-|Plural| $d\color{#EC5F5F}{ie}$| $d\color{#EC5F5F}{ie}$| $d\color{#EC5F5F}{en}$| $d\color{#EC5F5F}{er}$|
+| Maskulinum| der / ein | den / einen| dem / einem| des / eines|
+|Neutrum| das / ein| das / ein| dem / einem| des / eines|
+|Femininum| die / eine| die / eine | der / einer| der / einer|
+|Plural| die / -| die / -| den / -| der / -|

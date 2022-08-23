@@ -12,3 +12,9 @@
 | Sie | Sie| Ihnen | - |
 
 # Relativpronomen
+|            | Nominativ | Akkusativ | Dativ | Genitiv |
+|---         |---        |---        |---    |---      |
+| Maskulinum |     der      |    den      |    dem    |   $\color{#EC5F5F}dessen$    |
+| Neutrum    |      das     |     das      |    dem   |    $\color{#EC5F5F}dessen$     |
+| Femininum  |       die    |     die      |    der   |     $\color{#EC5F5F}deren$    |
+| Plural     |      die     |      die     |     $\color{#EC5F5F}denen$  |     $\color{#EC5F5F}deren$     |

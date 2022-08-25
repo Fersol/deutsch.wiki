@@ -21,4 +21,6 @@
 
 Meine Kollegin, $\color{#EC5F5F}die$ Olga heißt, ist dreißig Jahre alt. – Моей коллеге, которую зовут Ольга, тридцать лет.
 
+Die Freundin, $\color{#E853D9}durch$ $\color{#EC5F5F}die$ sie einen Job vermittelt bekommen hat, arbeitet im Handel.
+
 Падеж подбирается подходящий для придаточного предложения.

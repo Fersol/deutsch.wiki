@@ -20,3 +20,5 @@
 | Plural     |      die     |      die     |     $\color{#EC5F5F}denen$  |     $\color{#EC5F5F}deren$     |
 
 Meine Kollegin, $\color{#EC5F5F}die$ Olga heißt, ist dreißig Jahre alt. – Моей коллеге, которую зовут Ольга, тридцать лет.
+
+Падеж подбирается подходящий для придаточного предложения.

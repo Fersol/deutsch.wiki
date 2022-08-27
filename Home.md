@@ -27,3 +27,9 @@ PINK COLOR = #E853D9,  $\color{#E853D9}{example}$
 | Neutrum    |           |           |       |         |
 | Femininum  |           |           |       |         |
 | Plural     |           |           |       |         |
+
+| Nomen | Verb | Nomen | Verb |
+|---    |---   |---    |---   |
+| ich   | gehe | wir   | gehen |
+| du    | gehest | ihr | gehet |
+| er, es, sie, man| geht | sie, Sie | gehen |

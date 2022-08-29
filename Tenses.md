@@ -26,6 +26,17 @@
 | du    | ${\color{#E853D9}ver}schei{\color{#EC5F5F}st}$ | ihr | ${\color{#E853D9}ver}schei{\color{#EC5F5F}et}$ |
 | er, es, sie, man| ${\color{#E853D9}ver}schei{\color{#EC5F5F}t}$ | sie, Sie | ${\color{#E853D9}ver}schei{\color{#EC5F5F}en}$ |
 
+PASSIV
+
+werden (Präsens) + Partizip 2
+
+| Nomen | Verb | Nomen | Verb |
+|---    |---   |---    |---   |
+| ich   | ${\color{#E8A053}werde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ | wir   | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| du    | ${\color{#E8A053}wirst} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ | ihr | ${\color{#E8A053}werdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| er, es, sie, man| ${\color{#E8A053}wird} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ | sie, Sie | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$|
+
+
 
 ## Perfect
 

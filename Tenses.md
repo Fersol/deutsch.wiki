@@ -43,6 +43,19 @@ PASSIV = werden (Präteritum) + Partizip 2
 
 ## Plusquam perfect
 
+= haben/sein (Präteritum) + Partizip 2
+
+| Nomen           | Verb1                        | Verb 2 | Verb 3 | Verb4 | PASSIV |
+|---              |---                           |---     |---     |---    |---     |
+| ich             |  ${\color{#E8A053}hatte}~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$  | ${\color{#E8A053}war}~{\color{#EC5F5F}ge}gangen$ | ${\color{#E8A053}hatte}~{\color{#E853D9}an}{\color{#EC5F5F}ge}schau{\color{#EC5F5F}t}$ | ${\color{#E8A053}war}~{\color{#E853D9}ver}sch{\color{#E8A053}ie}den$ | ${\color{#E8A053}war} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~{\color{#E8A053}worden}$ |
+| du              |  ${\color{#E8A053}hattest}~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ | ${\color{#E8A053}warst}~{\color{#EC5F5F}ge}gangen$| ${\color{#E8A053}hattest}~{\color{#E853D9}an}{\color{#EC5F5F}ge}schau{\color{#EC5F5F}t}$| ${\color{#E8A053}warst}~{\color{#E853D9}ver}sch{\color{#E8A053}ie}den$ | ${\color{#E8A053}warst} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~{\color{#E8A053}worden}$ |
+| er, es, sie, man|  ${\color{#E8A053}hatte}~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$  | ${\color{#E8A053}war}~{\color{#EC5F5F}ge}gangen$ | ${\color{#E8A053}hatte}~{\color{#E853D9}an}{\color{#EC5F5F}ge}schau{\color{#EC5F5F}t}$| ${\color{#E8A053}war}~{\color{#E853D9}ver}sch{\color{#E8A053}ie}den$ | ${\color{#E8A053}war} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~{\color{#E8A053}worden}$ |
+| wir             |  ${\color{#E8A053}hatten}~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ | ${\color{#E8A053}waren}~{\color{#EC5F5F}ge}gangen$ | ${\color{#E8A053}hatten}~{\color{#E853D9}an}{\color{#EC5F5F}ge}schau{\color{#EC5F5F}t}$ | ${\color{#E8A053}waren}~{\color{#E853D9}ver}sch{\color{#E8A053}ie}den$ | ${\color{#E8A053}waren} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~{\color{#E8A053}worden}$ |
+| ihr             |  ${\color{#E8A053}hattet}~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ | ${\color{#E8A053}wart}~{\color{#EC5F5F}ge}gangen$ | ${\color{#E8A053}hattet}~{\color{#E853D9}an}{\color{#EC5F5F}ge}schau{\color{#EC5F5F}t}$ | ${\color{#E8A053}wart}~{\color{#E853D9}ver}sch{\color{#E8A053}ie}den$ | ${\color{#E8A053}wart} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~{\color{#E8A053}worden}$ |
+| sie, Sie        |  ${\color{#E8A053}hatten}~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ | ${\color{#E8A053}waren}~{\color{#EC5F5F}ge}gangen$ | ${\color{#E8A053}hatten}~{\color{#E853D9}an}{\color{#EC5F5F}ge}schau{\color{#EC5F5F}t}$ | ${\color{#E8A053}waren}~{\color{#E853D9}ver}sch{\color{#E8A053}ie}den$ | ${\color{#E8A053}waren} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~{\color{#E8A053}worden}$ |
+
+= sein (Präteritum) + Partizip 2 + worden
+
 ## Futur 1
 
 ## Futur 2

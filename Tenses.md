@@ -4,12 +4,12 @@
 
 | Nomen           | Verb1                        | Verb 2 | Verb 3 | Verb4 | PASSIV |
 |---              |---                           |---     |---     |---    |---     |
-| ich             |  $beginn{\color{#EC5F5F}e}$  | $helf{\color{#EC5F5F}e}$ | $schau{\color{#EC5F5F}e}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}schei{\color{#EC5F5F}e}$ | ${\color{#E8A053}werde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-| du              |  $beginn{\color{#EC5F5F}st}$ | $h{\color{#E8A053}i}lf{\color{#EC5F5F}st}$| $schau{\color{#EC5F5F}st}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}schei{\color{#EC5F5F}est}$ | ${\color{#E8A053}wirst} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-| er, es, sie, man|  $beginn{\color{#EC5F5F}t}$  | $h{\color{#E8A053}i}lf{\color{#EC5F5F}t}$ | $schau{\color{#EC5F5F}t}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}schei{\color{#EC5F5F}et}$ | ${\color{#E8A053}wird} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-| wir             |  $beginn{\color{#EC5F5F}en}$ | $helf{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}en}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}schei{\color{#EC5F5F}en}$ | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-| ihr             |  $beginn{\color{#EC5F5F}et}$ | $helf{\color{#EC5F5F}et}$ | $schau{\color{#EC5F5F}et}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}schei{\color{#EC5F5F}et}$ | ${\color{#E8A053}werdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-| sie, Sie        |  $beginn{\color{#EC5F5F}en}$ | $helf{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}en}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}schei{\color{#EC5F5F}en}$ | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| ich             |  $beginn{\color{#EC5F5F}e}$  | $helf{\color{#EC5F5F}e}$ | $schau{\color{#EC5F5F}e}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}scheid{\color{#EC5F5F}e}$ | ${\color{#E8A053}werde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| du              |  $beginn{\color{#EC5F5F}st}$ | $h{\color{#E8A053}i}lf{\color{#EC5F5F}st}$| $schau{\color{#EC5F5F}st}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}scheid{\color{#EC5F5F}est}$ | ${\color{#E8A053}wirst} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| er, es, sie, man|  $beginn{\color{#EC5F5F}t}$  | $h{\color{#E8A053}i}lf{\color{#EC5F5F}t}$ | $schau{\color{#EC5F5F}t}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}scheid{\color{#EC5F5F}et}$ | ${\color{#E8A053}wird} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| wir             |  $beginn{\color{#EC5F5F}en}$ | $helf{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}en}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}scheid{\color{#EC5F5F}en}$ | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| ihr             |  $beginn{\color{#EC5F5F}et}$ | $helf{\color{#EC5F5F}et}$ | $schau{\color{#EC5F5F}t}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}scheid{\color{#EC5F5F}et}$ | ${\color{#E8A053}werdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| sie, Sie        |  $beginn{\color{#EC5F5F}en}$ | $helf{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}en}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}scheid{\color{#EC5F5F}en}$ | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
 
 PASSIV = werden (Präsens) + Partizip 2
 
@@ -60,33 +60,48 @@ PASSIV = werden (Präteritum) + Partizip 2
 
 ## Futur 2
 
-# Konjuktiv 1
+# Konjuktiv
+> Условная форма
 
-## Präsens
+## Konjuktiv 1
 
-## Perfect
+= Präsens + -e- 
+
+| Nomen           | Verb1                        | Verb 2 | Verb 3 | Verb4 | PASSIV |
+|---              |---                           |---     |---     |---    |---     |
+| ich             |  $beginn{\color{#EC5F5F}e}$  | $helf{\color{#EC5F5F}e}$ | $schau{\color{#EC5F5F}e}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}scheid{\color{#EC5F5F}e}$ | ${\color{#E8A053}werde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| du              |  $beginn{\color{#E8A053}e}{\color{#EC5F5F}st}$ | $helf{\color{#E8A053}e}{\color{#EC5F5F}st}$| $schau{\color{#E8A053}e}{\color{#EC5F5F}st}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}scheid{\color{#EC5F5F}est}$ | ${\color{#E8A053}werdest} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| er, es, sie, man|  $beginn{\color{#E8A053}e}$  | $helf{\color{#E8A053}e}$ | $schau{\color{#E8A053}e}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}scheid{\color{#E8A053}e}$ | ${\color{#E8A053}werde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| wir             |  $beginn{\color{#EC5F5F}en}$ | $helf{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}en}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}scheid{\color{#EC5F5F}en}$ | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| ihr             |  $beginn{\color{#EC5F5F}et}$ | $helf{\color{#EC5F5F}et}$ | $schau{\color{#EC5F5F}et}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}scheid{\color{#EC5F5F}et}$ | ${\color{#E8A053}werdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| sie, Sie        |  $beginn{\color{#EC5F5F}en}$ | $helf{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}en}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}scheid{\color{#EC5F5F}en}$ | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+
+PASSIV = werden (Konjuktiv 1) + Partizip 2
+
+## Konjuktiv 2
+starke verben = Präteritum + -e-  (Umlaut)
+
+schwache verben = Präteritum
+
+| Nomen           | Verb1                        | Verb 2 | Verb 3 | Verb4 | PASSIV |
+|---              |---                           |---     |---     |---    |---     |
+| ich             |  $beg{\color{#E8A053}ä}nn{\color{#E8A053}e}$  | $h{\color{#E8A053}ä}lf{\color{#E8A053}e}$ | $schau{\color{#EC5F5F}te}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}sch{\color{#E8A053}ie}d{\color{#E8A053}e}$ | ${\color{#E8A053}würde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| du              |  $beg{\color{#E8A053}ä}nn{\color{#E8A053}e}{\color{#EC5F5F}st}$ | $h{\color{#E8A053}ä}lf{\color{#E8A053}e}{\color{#EC5F5F}st}$| $schau{\color{#EC5F5F}test}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}sch{\color{#E8A053}ie}d{\color{#EC5F5F}est}$ | ${\color{#E8A053}würdest} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| er, es, sie, man|  $beg{\color{#E8A053}ä}nn{\color{#E8A053}e}$  | $h{\color{#E8A053}ä}lf{\color{#E8A053}e}$ | $schau{\color{#EC5F5F}te}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}sch{\color{#E8A053}ie}d{\color{#E8A053}e}$ | ${\color{#E8A053}würde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| wir             |  $beg{\color{#E8A053}ä}nn{\color{#EC5F5F}en}$ | $h{\color{#E8A053}ä}lf{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}ten}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}sch{\color{#E8A053}ie}d{\color{#EC5F5F}en}$ | ${\color{#E8A053}würden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| ihr             |  $beg{\color{#E8A053}ä}nn{\color{#EC5F5F}et}$ | $h{\color{#E8A053}ä}lf{\color{#EC5F5F}et}$ | $schau{\color{#EC5F5F}tet}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}sch{\color{#E8A053}ie}d{\color{#EC5F5F}et}$ | ${\color{#E8A053}würdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| sie, Sie        |  $beg{\color{#E8A053}ä}nn{\color{#EC5F5F}en}$ | $h{\color{#E8A053}ä}lf{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}ten}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}sch{\color{#E8A053}ie}d{\color{#EC5F5F}en}$ | ${\color{#E8A053}würden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+
+PASSIV = werden (Konjuktiv 2) + Partizip 2
 
 ## Präteritum
 
-## Plusquam perfect
+## Plusquamperfekt
 
 ## Futur 1
 
 ## Futur 2
 
-# Konjuktiv 2
-
-## Präsens
-
-## Perfect
-
-## Präteritum
-
-## Plusquam perfect
-
-## Futur 1
-
-## Futur 2
 
 # Imperativ
 > Повелительное наклонение

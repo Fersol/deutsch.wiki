@@ -13,6 +13,19 @@
 
 PASSIV = werden (Präsens) + Partizip 2
 
+## Präteritum
+
+| Nomen           | Verb1                        | Verb 2 | Verb 3 | Verb4 | PASSIV |
+|---              |---                           |---     |---     |---    |---     |
+| ich             |  $verlieb{\color{#EC5F5F}te}$  | ${\color{#E8A053}half}{\color{#EC5F5F}}$ | $schau{\color{#EC5F5F}te}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}}$ | ${\color{#E8A053}wurde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| du              |  $verlieb{\color{#EC5F5F}test}$ | ${\color{#E8A053}half}{\color{#EC5F5F}st}$| $schau{\color{#EC5F5F}test}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}st}$ | ${\color{#E8A053}wurdest} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| er, es, sie, man|  $verlieb{\color{#EC5F5F}te}$  | ${\color{#E8A053}half}{\color{#EC5F5F}}$ | $schau{\color{#EC5F5F}te}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}}$ | ${\color{#E8A053}wurde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| wir             |  $verlieb{\color{#EC5F5F}ten}$ | ${\color{#E8A053}half}{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}ten}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}en}$ | ${\color{#E8A053}wurden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| ihr             |  $verlieb{\color{#EC5F5F}tet}$ | ${\color{#E8A053}half}{\color{#EC5F5F}t}$ | $schau{\color{#EC5F5F}tet}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}t}$ | ${\color{#E8A053}wurdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+| sie, Sie        |  $verlieb{\color{#EC5F5F}ten}$ | ${\color{#E8A053}half}{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}ten}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}en}$ | ${\color{#E8A053}wurden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
+
+PASSIV = werden (Präteritum) + Partizip 2
+
 ## Perfect
 
 = haben/sein (Präsens) + Partizip 2
@@ -27,19 +40,6 @@ PASSIV = werden (Präsens) + Partizip 2
 | sie, Sie        |  ${\color{#E8A053}haben}~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ | ${\color{#E8A053}sind}~{\color{#EC5F5F}ge}gangen$ | ${\color{#E8A053}haben}~{\color{#E853D9}an}{\color{#EC5F5F}ge}schau{\color{#EC5F5F}t}$ | ${\color{#E8A053}sind}~{\color{#E853D9}ver}sch{\color{#E8A053}ie}den$ | ${\color{#E8A053}sind} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~{\color{#E8A053}worden}$ |
 
 PASSIV = sein (Präsens) + Partizip 2 + worden
-
-## Präteritum
-
-| Nomen           | Verb1                        | Verb 2 | Verb 3 | Verb4 | PASSIV |
-|---              |---                           |---     |---     |---    |---     |
-| ich             |  $verlieb{\color{#EC5F5F}te}$  | ${\color{#E8A053}half}{\color{#EC5F5F}}$ | $schau{\color{#EC5F5F}te}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}}$ | ${\color{#E8A053}wurde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-| du              |  $verlieb{\color{#EC5F5F}test}$ | ${\color{#E8A053}half}{\color{#EC5F5F}st}$| $schau{\color{#EC5F5F}test}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}st}$ | ${\color{#E8A053}wurdest} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-| er, es, sie, man|  $verlieb{\color{#EC5F5F}te}$  | ${\color{#E8A053}half}{\color{#EC5F5F}}$ | $schau{\color{#EC5F5F}te}~{\color{#E8A053}an}$| ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}}$ | ${\color{#E8A053}wurde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-| wir             |  $verlieb{\color{#EC5F5F}ten}$ | ${\color{#E8A053}half}{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}ten}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}en}$ | ${\color{#E8A053}wurden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-| ihr             |  $verlieb{\color{#EC5F5F}tet}$ | ${\color{#E8A053}half}{\color{#EC5F5F}t}$ | $schau{\color{#EC5F5F}tet}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}t}$ | ${\color{#E8A053}wurdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-| sie, Sie        |  $verlieb{\color{#EC5F5F}ten}$ | ${\color{#E8A053}half}{\color{#EC5F5F}en}$ | $schau{\color{#EC5F5F}ten}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}{\color{#E8A053}schied}{\color{#EC5F5F}en}$ | ${\color{#E8A053}wurden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
-
-PASSIV = werden (Präteritum) + Partizip 2
 
 ## Plusquam perfect
 
@@ -120,7 +120,7 @@ schwache verben = Präteritum
 
 PASSIV = werden (Konjuktiv 2) + Partizip 2
 
-## Präteritum
+## Perfect
 
 ## Plusquamperfekt
 

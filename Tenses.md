@@ -109,6 +109,8 @@ starke verben = Präteritum + -e-  (Umlaut)
 
 schwache verben = Präteritum
 
+> würde - форма = werden (Konjuktiv 2) + Infinitiv
+
 | Nomen           | Verb1                        | Verb 2 | Verb 3 | Verb4 | PASSIV |
 |---              |---                           |---     |---     |---    |---     |
 | ich             |  $beg{\color{#E8A053}ä}nn{\color{#E8A053}e}$  | $h{\color{#E8A053}ä}lf{\color{#E8A053}e}$ | $schau{\color{#EC5F5F}te}~{\color{#E8A053}an}$ | ${\color{#E853D9}ver}sch{\color{#E8A053}ie}d{\color{#E8A053}e}$ | ${\color{#E8A053}würde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t}$ |
@@ -122,11 +124,63 @@ PASSIV = werden (Konjuktiv 2) + Partizip 2
 
 ## Perfect
 
+= sein/haben (Konjuktiv 1) + Partizip 2
+
+| Nomen           | Verb1                        | PASSIV |
+|---              |---                           |---     |
+| ich             |  ${\color{#E8A053}sei} ~begonnen$  | ${\color{#E8A053}werde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| du              |  ${\color{#E8A053}seiest} ~begonnen$ | ${\color{#E8A053}wirst} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| er, es, sie, man|  ${\color{#E8A053}sei} ~begonnen$  | ${\color{#E8A053}wird} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| wir             |  ${\color{#E8A053}seien} ~begonnen$ | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| ihr             |  ${\color{#E8A053}seiet} ~begonnen$ | ${\color{#E8A053}werdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| sie, Sie        |  ${\color{#E8A053}seien} ~begonnen$ |  ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+
+PASSIV = ???
+
 ## Plusquamperfekt
+
+= sein/haben (Konjuktiv 2) + Partizip 2
+
+| Nomen           | Verb1                        | PASSIV |
+|---              |---                           |---     |
+| ich             |  ${\color{#E8A053}wäre} ~begonnen$  | ${\color{#E8A053}werde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| du              |  ${\color{#E8A053}wärest} ~begonnen$ | ${\color{#E8A053}wirst} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| er, es, sie, man|  ${\color{#E8A053}wäre} ~begonnen$  | ${\color{#E8A053}wird} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| wir             |  ${\color{#E8A053}wären} ~begonnen$ | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| ihr             |  ${\color{#E8A053}wäret} ~begonnen$ | ${\color{#E8A053}werdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| sie, Sie        |  ${\color{#E8A053}wären} ~begonnen$ |  ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+
+PASSIV = ???
 
 ## Futur 1
 
+= werden (Konjuktiv 1) + Infinitiv
+
+| Nomen           | Verb1                        | PASSIV |
+|---              |---                           |---     |
+| ich             |  ${\color{#E8A053}werde} ~beginnen$  | ${\color{#E8A053}werde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| du              |  ${\color{#E8A053}werest} ~beginnen$ | ${\color{#E8A053}wirst} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| er, es, sie, man|  ${\color{#E8A053}werde} ~beginnen$  | ${\color{#E8A053}wird} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| wir             |  ${\color{#E8A053}werden} ~beginnen$ | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| ihr             |  ${\color{#E8A053}werdet} ~beginnen$ | ${\color{#E8A053}werdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| sie, Sie        |  ${\color{#E8A053}werden} ~beginnen$ |  ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+
+PASSIV = ???
+
 ## Futur 2
+
+= werden (Konjuktiv 1) + Partizip 2 + haben/sein
+
+| Nomen           | Verb1                        | PASSIV |
+|---              |---                           |---     |
+| ich             |  ${\color{#E8A053}werde} ~begonnen ~haben$  | ${\color{#E8A053}werde} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| du              |  ${\color{#E8A053}werest} ~begonnen$ | ${\color{#E8A053}wirst} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| er, es, sie, man|  ${\color{#E8A053}werde} ~begonnen$  | ${\color{#E8A053}wird} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| wir             |  ${\color{#E8A053}werden} ~begonnen$ | ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| ihr             |  ${\color{#E8A053}werdet} ~begonnen$ | ${\color{#E8A053}werdet} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+| sie, Sie        |  ${\color{#E8A053}werden} ~begonnen$ |  ${\color{#E8A053}werden} ~{\color{#EC5F5F}ge}lieb{\color{#EC5F5F}t} ~werden$ |
+
+PASSIV = ???
 
 
 # Imperativ
